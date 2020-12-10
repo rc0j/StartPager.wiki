@@ -8,3 +8,6 @@
 
 ## How do you add emojis?:
 ![imgur.how.do.you.add.emoji.gif](https://i.imgur.com/lnf9Lzc.gif)
+
+## How do you add line-awesome icons?
+![imgur.how.do.you.add.line-awesome.gif](https://i.imgur.com/Am5TrGB.gif)
