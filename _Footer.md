@@ -1,3 +1,3 @@
-**Where to?**
+## **Where to?**
 
-`Favorites feature:` [GO](https://github.com/mraif13/Saturn-startpage/wiki/Favorites-feature)
+## `Favorites feature:` [GO](https://github.com/mraif13/Saturn-startpage/wiki/Favorites-feature)
