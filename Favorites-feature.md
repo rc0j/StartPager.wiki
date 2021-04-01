@@ -9,7 +9,7 @@
 ## How do you add emojis? [Method 1]
 ![imgur.how.do.you.add.emoji.gif](https://i.imgur.com/lnf9Lzc.gif)
 
-## How do you add emojis? [Method 2] `[Beta]`
+## How do you add emojis? [Method 2] `[No longer supported]`
 Recently favorites started to support emoji css. Use it here: [Emoji CSS](https://emoji-css.afeld.me/)
 ![imgur.how.do.you.add.emoji.gif2](https://i.imgur.com/b7wW4F4.gif)
 
