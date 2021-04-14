@@ -8,7 +8,7 @@ Saturn is a **free & open source new-tab** replacement build with speed and user
 - Everything is straight forward and gets you where you need to go quickly. Distractions free. 
 
 **Fast & Lightweight,**
-- Saturn was made with speed in mind, no useless animations and bulky code. Everything loads in a matter of seconds.
+- Saturn was made with speed in mind, no useless animations or bulky code. Everything loads in a matter of seconds.
 
 **Free as in FREE!**
 - Saturn will always be **free**. I originally build this for my own but decided to open source it later on for everyone else to use.
