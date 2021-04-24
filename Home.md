@@ -14,4 +14,4 @@ Saturn Startpage is a **free & open source new-tab** replacement build with spee
 - Saturn will always be **free**. I originally build this for my own but decided to open source it later on for everyone else to use.
 
 **No external connections**
-- Most of the parts of Saturn is loaded locally to reduce slow speed and make it 100% offline.
+- Saturn's core features are all loaded locally to reduce slow speed and make it 90% offline.
