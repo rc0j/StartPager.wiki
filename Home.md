@@ -1,6 +1,6 @@
 Welcome to the Saturn Startpage wiki!
 
-Saturn is a **free & open source new-tab** replacement build with speed and user experience in mind. No useless features, no nasty analytics and no bullshit. 
+Saturn Startpage is a **free & open source new-tab** replacement build with speed and user experience in mind. No useless features, no nasty analytics and no bullshit. 
 
 ## Features: 
 
